@@ -31,19 +31,19 @@
     <text class="mono" x="74" y="127.33333333333334" font-size="10" fill="var(--muted)" text-anchor="end">100</text>
     <line x1="88" y1="70" x2="940" y2="70" stroke="var(--rule)" stroke-dasharray="2 4"/>
     <text class="mono" x="74" y="74" font-size="10" fill="var(--muted)" text-anchor="end">150</text>
-    <text class="mono" x="88" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">NOV 19</text>
-    <text class="mono" x="234.89655172413794" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">NOV 24</text>
-    <text class="mono" x="381.7931034482759" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">NOV 29</text>
-    <text class="mono" x="528.6896551724137" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">DEC 04</text>
-    <text class="mono" x="675.5862068965517" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">DEC 09</text>
-    <text class="mono" x="822.4827586206897" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">DEC 14</text>
-    <text class="mono" x="940" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">DEC 18</text>
+    <text class="mono" x="88" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">NOV 20</text>
+    <text class="mono" x="234.89655172413794" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">NOV 25</text>
+    <text class="mono" x="381.7931034482759" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">NOV 30</text>
+    <text class="mono" x="528.6896551724137" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">DEC 05</text>
+    <text class="mono" x="675.5862068965517" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">DEC 10</text>
+    <text class="mono" x="822.4827586206897" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">DEC 15</text>
+    <text class="mono" x="940" y="252" font-size="10" letter-spacing="1" fill="var(--muted)" text-anchor="middle">DEC 19</text>
   </g>
-  <path class="fade a3" d="M88.0 230.0 L117.4 230.0 L146.8 230.0 L176.1 210.8 L205.5 200.1 L234.9 75.3 L264.3 172.4 L293.7 171.3 L323.0 201.2 L352.4 230.0 L381.8 230.0 L411.2 228.9 L440.6 153.2 L469.9 203.3 L499.3 171.3 L528.7 221.5 L558.1 230.0 L587.4 228.9 L616.8 202.3 L646.2 169.2 L675.6 194.8 L705.0 121.2 L734.3 230.0 L763.7 230.0 L793.1 230.0 L822.5 202.3 L851.9 112.7 L881.2 189.5 L910.6 209.7 L940.0 230.0 L940 230 L88 230 Z" fill="var(--bone)" fill-opacity=".08"/>
-  <path class="draw a3" d="M88.0 230.0 L117.4 230.0 L146.8 230.0 L176.1 210.8 L205.5 200.1 L234.9 75.3 L264.3 172.4 L293.7 171.3 L323.0 201.2 L352.4 230.0 L381.8 230.0 L411.2 228.9 L440.6 153.2 L469.9 203.3 L499.3 171.3 L528.7 221.5 L558.1 230.0 L587.4 228.9 L616.8 202.3 L646.2 169.2 L675.6 194.8 L705.0 121.2 L734.3 230.0 L763.7 230.0 L793.1 230.0 L822.5 202.3 L851.9 112.7 L881.2 189.5 L910.6 209.7 L940.0 230.0" stroke="var(--bone)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path class="fade a3" d="M88.0 230.0 L117.4 230.0 L146.8 210.8 L176.1 200.1 L205.5 75.3 L234.9 172.4 L264.3 171.3 L293.7 201.2 L323.0 230.0 L352.4 230.0 L381.8 228.9 L411.2 153.2 L440.6 203.3 L469.9 171.3 L499.3 221.5 L528.7 230.0 L558.1 228.9 L587.4 202.3 L616.8 169.2 L646.2 194.8 L675.6 121.2 L705.0 230.0 L734.3 230.0 L763.7 230.0 L793.1 202.3 L822.5 112.7 L851.9 189.5 L881.2 209.7 L910.6 230.0 L940.0 230.0 L940 230 L88 230 Z" fill="var(--bone)" fill-opacity=".08"/>
+  <path class="draw a3" d="M88.0 230.0 L117.4 230.0 L146.8 210.8 L176.1 200.1 L205.5 75.3 L234.9 172.4 L264.3 171.3 L293.7 201.2 L323.0 230.0 L352.4 230.0 L381.8 228.9 L411.2 153.2 L440.6 203.3 L469.9 171.3 L499.3 221.5 L528.7 230.0 L558.1 228.9 L587.4 202.3 L616.8 169.2 L646.2 194.8 L675.6 121.2 L705.0 230.0 L734.3 230.0 L763.7 230.0 L793.1 202.3 L822.5 112.7 L851.9 189.5 L881.2 209.7 L910.6 230.0 L940.0 230.0" stroke="var(--bone)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
   <g class="fade a5">
-    <circle cx="234.89655172413794" cy="75.33333333333334" r="4.5" fill="var(--bone)" stroke="#FFFFFF" stroke-width="2"/>
-    <text class="mono" x="234.89655172413794" y="61.33333333333334" font-size="11" letter-spacing="1" fill="var(--bone)" text-anchor="middle">peak 145 · NOV 24</text>
+    <circle cx="205.51724137931035" cy="75.33333333333334" r="4.5" fill="var(--bone)" stroke="#FFFFFF" stroke-width="2"/>
+    <text class="mono" x="205.51724137931035" y="61.33333333333334" font-size="11" letter-spacing="1" fill="var(--bone)" text-anchor="start">peak 145 · NOV 24</text>
   </g>
   <text class="mono fade a6" x="48" y="288" font-size="10" letter-spacing="1.5" fill="var(--dim)">daily contributions · refreshed every night · private client work counts when enabled in profile settings</text>
 </svg>
